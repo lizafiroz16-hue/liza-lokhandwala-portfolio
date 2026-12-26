@@ -488,3 +488,88 @@ body{font-weight:400}
   .lily-cluster{animation:none}
   .phone-dots,.phone-notch{display:none}
 }
+
+/* ---------- purple4 decisive light fix ---------- */
+:root{color-scheme:light}
+html,body,main,section,.scene,.pin-wrap,.pin,.chapter,.page-hero,.finale{background:#FBF7FF!important;color:#2E1065!important}
+main>section:nth-of-type(even),main>div:nth-of-type(even)>section{background:#F6EFFD!important}
+body{background:#FBF7FF!important}
+.bloom-field,.wash,.ghost,.letterbox,.orbit-ring{display:none!important}
+.lily-field,.hr-field{z-index:0!important}
+main{position:relative;z-index:2}
+.lily-cluster{width:34vmin!important;height:34vmin!important;opacity:.55!important}
+.lily-cluster.main{top:-7vmin!important;right:-13vmin!important;bottom:auto!important;left:auto!important}
+.lily-cluster.small{width:26vmin!important;height:26vmin!important;left:-11vmin!important;bottom:-7vmin!important;top:auto!important;right:auto!important;opacity:.45!important}
+.finale-lilies{background:linear-gradient(165deg,#FFFFFF,#F3EAFB)!important}
+.finale-lilies .lily-cluster{width:36vmin!important;height:36vmin!important;opacity:.6!important}
+.sheet-lilies .lily-cluster{width:34vmin!important;height:34vmin!important;opacity:.55!important}
+.hr-motif{opacity:.28!important}
+.reveal,.line-mask>span,.culture-list li{opacity:1!important;transform:none!important;filter:none!important}
+.scene{min-height:0!important;padding:104px 6vw 104px!important}
+.hero{min-height:94svh!important;padding-top:128px!important}
+.hero-foot{position:static!important;margin-top:7vh;width:100%}
+.chapter{min-height:0!important;padding-top:104px!important;padding-bottom:104px!important}
+.page-hero{min-height:0!important;padding-top:140px!important;padding-bottom:64px!important}
+.brand{background:#FFFFFF!important;z-index:90}
+.pill{background:#FFFFFF!important;z-index:95;max-width:97vw}
+.pin-wrap{height:auto!important}
+.pin{position:static!important;height:auto!important;min-height:0!important;padding:104px 6vw!important;overflow:visible!important}
+.credits-window{height:auto!important;overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important;margin-top:4vh}
+.credits-track{position:static!important;transform:none!important}
+.credit{height:auto!important;padding:11px 0!important;opacity:1!important;white-space:normal!important;font-size:clamp(26px,4.6vw,58px)!important;justify-content:center;border-bottom:1px solid rgba(124,58,237,.14)}
+.credit.active{color:#6D28D9!important}
+.monitor{width:min(1020px,100%)!important}
+.monitor-frame{aspect-ratio:auto!important;padding:20px;background:#FFFFFF!important}
+.filmstrip{position:static!important;display:grid!important;grid-template-columns:repeat(3,1fr);gap:12px;padding:0!important;transform:none!important}
+.clip{aspect-ratio:auto!important;min-height:132px}
+.clip small{display:block!important}
+.wave{position:static!important;height:42px;margin-top:18px}
+.playhead{display:none!important}
+.phone-stage{flex-direction:column!important;gap:28px}
+.phone{width:min(360px,90vw)!important;aspect-ratio:auto!important}
+.phone-screen{height:auto!important;background:linear-gradient(170deg,#F3EAFB,#FFFFFF 60%)!important;padding:56px 20px 26px}
+.phone-art,.phone-dots{display:none!important}
+.phone-step{position:relative!important;inset:auto!important;opacity:1!important;transform:none!important;filter:none!important;padding:18px 2px!important;border-top:1px solid rgba(124,58,237,.2)}
+.phone-step h3{font-size:32px!important;margin:8px 0!important}
+.phone-counter{font-size:clamp(56px,14vw,120px)}
+.orbit-stage{height:auto!important;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;width:min(920px,100%)!important}
+.orbit-centre{position:static!important;transform:none!important;width:auto!important;grid-column:1/-1;padding:12px 0 22px}
+.orbit-card{position:static!important;transform:none!important;width:auto!important;aspect-ratio:auto!important;min-height:138px}
+.orbit-card:last-child{grid-column:1/-1;min-height:110px}
+.row{background:rgba(255,255,255,.75)}
+.folder{min-height:0!important;padding:104px 26px 28px!important}
+.folder .tab{top:72px!important}
+.folder-desc{display:block;margin-top:12px;font-size:16px;line-height:1.55;color:var(--ink-dim);max-width:30em}
+.thumbs{height:80px!important;top:-24px!important}
+.portrait-frame{background:#EDE1FC url("") center 18%/cover no-repeat;background-image:var(--portrait-url)!important}
+.portrait-frame img{width:100%!important;height:100%!important;min-height:340px;object-fit:cover!important;object-position:center 18%!important;background:#EDE1FC}
+.finale-name{font-size:clamp(52px,13.2vw,250px)!important;letter-spacing:0!important;overflow-wrap:normal}
+.person-line p{overflow-wrap:break-word}
+.sheet{height:min(92svh,820px)!important;background:#FFFFFF!important}
+.sheet-content{justify-content:center!important;padding:76px 32px 44px!important}
+.countdown-stage{width:min(76vw,440px)!important}
+@media(max-width:760px){
+  .scene,.pin{padding:96px 6vw 96px!important}
+  .hero{padding-top:124px!important}
+  .lily-cluster{width:30vmin!important;height:30vmin!important;opacity:.42!important}
+  .lily-cluster.main{right:-15vmin!important;top:-6vmin!important}
+  .lily-cluster.small{width:24vmin!important;height:24vmin!important;left:-13vmin!important;opacity:.36!important}
+  .hr-field{display:none!important}
+  .brand{font-size:11px;padding:9px 11px}
+  .pill{bottom:12px;padding:5px}
+  .pill a,.pill button{font-size:10px!important;padding:9px 7px!important;letter-spacing:.04em!important}
+  .cycle{font-size:15.5vw!important}
+  .huge{font-size:clamp(48px,13vw,120px)!important}
+  .filmstrip{grid-template-columns:repeat(2,1fr)}
+  .clip{min-height:118px;padding:12px 10px!important}
+  .clip b{font-size:19px!important}
+  .clip small{font-size:10px!important}
+  .org{font-size:11.5vw!important}
+  .org small{display:block;margin:6px 0 10px!important}
+  .person-line p{font-size:27px!important;line-height:1.15!important}
+  .finale-name{font-size:12.6vw!important}
+  .folder{padding:98px 22px 26px!important}
+  .stats{margin-top:5vh}
+  .clock-row{gap:20px}
+  .arc-wrap{min-width:120px}
+}
