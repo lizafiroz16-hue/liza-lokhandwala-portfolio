@@ -637,3 +637,65 @@ main>section:last-child{padding-bottom:150px!important}
   .falling-petal{animation:none!important;top:6vh;opacity:.5!important}
   .petal-rain .falling-petal:nth-child(n+7){display:none}
 }
+
+/* ---------- purple6 phone QA fixes ---------- */
+/* 1 falling petals above page backgrounds, below nav */
+.petal-rain{position:fixed!important;inset:0;z-index:60!important;pointer-events:none!important;overflow:hidden}
+.sheet-rain{position:absolute!important;z-index:1!important}
+.falling-petal{opacity:.9}
+main{position:relative;z-index:2}
+.brand{z-index:90!important}
+.pill{z-index:95!important}
+/* 2 no black scenes, no disc */
+#selectedWork,.scene,.pin,.chapter,.page-hero,.finale,section{background:#FBF7FF!important}
+#selectedWork{background:linear-gradient(170deg,#FFFFFF,#F3EAFB)!important}
+.work-bg{display:none!important}
+#selectedWork .rows{background:#FFFFFF!important;backdrop-filter:none!important}
+.bloom-field,.wash,.ghost,.letterbox,.orbit-ring,.finale::before{display:none!important}
+.orbit-card{background:linear-gradient(165deg,#FFFFFF,#EDE1FC)!important}
+/* 3 portrait visible */
+.portrait-frame{aspect-ratio:auto!important;background:#EDE1FC!important;min-height:340px}
+.portrait-frame::after{display:none!important}
+.portrait-frame img{display:block!important;width:100%!important;height:420px!important;min-height:340px!important;object-fit:cover!important;object-position:center 18%!important;opacity:1!important;visibility:visible!important;background:#EDE1FC}
+.portrait-frame figcaption{position:static!important;padding:14px 18px;color:#4C1D95!important;background:#FFFFFF}
+/* 4 finale and countdown visible, tighter gaps */
+.finale{justify-content:center!important;padding-top:110px!important;padding-bottom:140px!important}
+.finale-name,.finale .lede,.finale .eyebrow,.count-num{opacity:1!important;transform:none!important;filter:none!important;visibility:visible!important;color:#2E1065!important}
+.finale-name{color:#4C1D95!important}
+.countdown-stage{margin:24px auto!important}
+.count-num{color:#6D28D9!important}
+.scene{padding-top:110px!important;padding-bottom:110px!important}
+main>section:last-child{padding-bottom:140px!important}
+/* 5 brand and nav clear of resting headings */
+.brand{top:10px!important;left:12px!important;padding:7px 10px!important;font-size:10px!important;letter-spacing:.14em!important;border-radius:12px!important;background:#FFFFFF!important}
+.brand small{font-size:8px!important;letter-spacing:.12em!important}
+.page-hero{padding-top:150px!important}
+.chapter{padding-top:140px!important}
+body.page-film .brand{top:10px!important}
+body.page-film .pill{bottom:12px!important}
+h1.display,h2.display{line-height:1!important;padding-top:.06em}
+/* 6 folders never cover labels */
+.folders{gap:30px!important;margin-top:36px!important}
+.folder{gap:14px!important;padding:24px!important;overflow:hidden}
+.folder .thumbs{position:static!important;height:auto!important;margin:0 0 6px!important}
+.folder .thumb{position:static!important;transform:none!important}
+.folder .tab{position:static!important;display:block!important;margin-top:4px!important;color:#5B21B6!important}
+.folder-title{display:block!important;margin-top:2px!important}
+.folder .count{position:static!important;display:block!important;margin-top:12px!important;padding-top:0!important;color:#5B21B6!important}
+.page-hero .lede{margin-bottom:8px!important}
+/* 7 monitor contrast */
+.clip{color:#FFFFFF!important}
+.clip b{color:#FFFFFF!important}
+.clip small{color:#FFFFFF!important;opacity:1!important;font-weight:700!important}
+/* 8 stray marks and chapter head */
+.chapter .eyebrow{margin-top:18px!important}
+.services li span,.credits-ten i{color:#5B21B6!important}
+@media(max-width:760px){
+  .scene{padding:104px 6vw 104px!important}
+  .page-hero{padding-top:142px!important}
+  .chapter{padding-top:132px!important}
+  .portrait-frame img{height:380px!important}
+  .finale-name{font-size:12.4vw!important}
+  .countdown-stage{width:min(72vw,360px)!important}
+  .folder{padding:20px!important}
+}

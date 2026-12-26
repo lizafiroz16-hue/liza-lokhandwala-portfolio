@@ -32,13 +32,13 @@ if(lilyField){
   lilyField.innerHTML='<div class="lily-cluster main">'+lilyCluster()+'</div><div class="lily-cluster small">'+lilyCluster()+'</div>';
   var rain=document.createElement("div"); rain.className="petal-rain"; rain.setAttribute("aria-hidden","true");
   document.body.appendChild(rain);
-  var petalCount = window.innerWidth < 760 ? 12 : 22;
+  var petalCount = window.innerWidth < 760 ? 16 : 24;
   for(var pi=0;pi<petalCount;pi++){
     var petal=document.createElement("span"); petal.className="falling-petal";
     var sz=12+((pi*7)%18);
     petal.style.left=((pi*47)%100)+"%";
     petal.style.width=sz+"px"; petal.style.height=Math.round(sz*1.55)+"px";
-    petal.style.opacity=(0.5+((pi*13)%45)/100).toFixed(2);
+    petal.style.opacity=(0.72+((pi*13)%28)/100).toFixed(2);
     petal.style.animationDelay=(-pi*1.37)+"s";
     petal.style.animationDuration=(11+((pi*29)%90)/10)+"s";
     petal.style.setProperty("--sway",((pi%2?1:-1)*(28+(pi*11)%46))+"px");
