@@ -30,13 +30,20 @@ function lilyCluster(){
 var lilyField=document.querySelector(".lily-field");
 if(lilyField){
   lilyField.innerHTML='<div class="lily-cluster main">'+lilyCluster()+'</div><div class="lily-cluster small">'+lilyCluster()+'</div>';
-  if(!reduced){
-    for(var pi=0;pi<9;pi++){
-      var petal=document.createElement("span"); petal.className="petal";
-      petal.style.left=(6+pi*11)+"%"; petal.style.top="-6vh";
-      petal.style.animationDelay=(-pi*2.1)+"s"; petal.style.animationDuration=(15+pi*1.7)+"s";
-      lilyField.appendChild(petal);
-    }
+  var rain=document.createElement("div"); rain.className="petal-rain"; rain.setAttribute("aria-hidden","true");
+  document.body.appendChild(rain);
+  var petalCount = window.innerWidth < 760 ? 12 : 22;
+  for(var pi=0;pi<petalCount;pi++){
+    var petal=document.createElement("span"); petal.className="falling-petal";
+    var sz=12+((pi*7)%18);
+    petal.style.left=((pi*47)%100)+"%";
+    petal.style.width=sz+"px"; petal.style.height=Math.round(sz*1.55)+"px";
+    petal.style.opacity=(0.5+((pi*13)%45)/100).toFixed(2);
+    petal.style.animationDelay=(-pi*1.37)+"s";
+    petal.style.animationDuration=(11+((pi*29)%90)/10)+"s";
+    petal.style.setProperty("--sway",((pi%2?1:-1)*(28+(pi*11)%46))+"px");
+    petal.style.setProperty("--spin",((pi%2?1:-1)*(220+(pi*37)%260))+"deg");
+    rain.appendChild(petal);
   }
 }
 var finaleLilies=document.querySelector(".finale-lilies");
@@ -386,6 +393,18 @@ var sheetLilies = document.getElementById("contactLilies");
 if(sheetLilies){
   sheetLilies.innerHTML = '<div class="lily-cluster" style="width:62vmin;height:62vmin;right:-22vmin;top:-12vh">' + lilyCluster() + '</div>' +
     '<div class="lily-cluster" style="width:44vmin;height:44vmin;left:-18vmin;bottom:-8vh;transform:scaleX(-1)">' + lilyCluster() + '</div>';
+  var sheetRain=document.createElement("div"); sheetRain.className="petal-rain sheet-rain"; sheetRain.setAttribute("aria-hidden","true");
+  for(var si=0;si<12;si++){
+    var sp=document.createElement("span"); sp.className="falling-petal";
+    var ssz=11+((si*6)%15);
+    sp.style.left=((si*53)%100)+"%"; sp.style.width=ssz+"px"; sp.style.height=Math.round(ssz*1.55)+"px";
+    sp.style.opacity=(0.55+((si*17)%40)/100).toFixed(2);
+    sp.style.animationDelay=(-si*1.53)+"s"; sp.style.animationDuration=(10+((si*31)%80)/10)+"s";
+    sp.style.setProperty("--sway",((si%2?1:-1)*(20+(si*9)%34))+"px");
+    sp.style.setProperty("--spin",((si%2?1:-1)*(200+(si*41)%240))+"deg");
+    sheetRain.appendChild(sp);
+  }
+  sheetLilies.appendChild(sheetRain);
 }
 var sheet = document.getElementById("contactSheet");
 var backdrop = document.getElementById("sheetBackdrop");
