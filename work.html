@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Work · Liza Lokhandwala</title>
+<meta name="description" content="All work by Liza Lokhandwala across talent acquisition, HR operations, onboarding, policies and people partnering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@300;400;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/portrait.js"></script>
+<script>if(window.PORTRAIT)document.documentElement.style.setProperty("--portrait-url",'url("'+window.PORTRAIT+'")');</script>
+</head>
+<body class="nebula-work">
+<div class="nebula" aria-hidden="true"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="moon-field" aria-hidden="true"><div class="moon"><div class="moon-tex"></div></div></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<a class="brand" href="index.html">Liza Lokhandwala<small>Senior HR Executive</small></a>
+
+<main>
+
+  <section class="scene page-hero">
+    <div class="wash" aria-hidden="true"><img data-portrait alt=""></div>
+    <p class="eyebrow reveal in">All Work <span class="dot">·</span> Folders</p>
+    <h1 class="display giant reveal in d1">All work</h1>
+    <p class="lede reveal in d2" style="margin-top:3vh">Five folders of people work, from first hello to belonging. Open a folder to filter the list.</p>
+  </section>
+
+  <section class="scene" style="min-height:auto;padding-top:8vh">
+    <p class="eyebrow reveal">Choose a folder</p>
+    <div class="folders reveal d1">
+      <button class="folder active" type="button" data-filter="all" aria-pressed="true">
+        <span class="thumbs" aria-hidden="true"><span class="thumb" data-thumb="all:0">Hiring</span><span class="thumb" data-thumb="all:1">Systems</span><span class="thumb" data-thumb="all:2">People</span></span>
+        <span class="tab">Every folder</span>
+        <span class="folder-title">All Work</span>
+        <span class="count">10 works</span>
+      </button>
+      <button class="folder" type="button" data-filter="talent" aria-pressed="false">
+        <span class="thumbs" aria-hidden="true"><span class="thumb" data-thumb="talent:0">Hire</span><span class="thumb" data-thumb="talent:1">Screen</span><span class="thumb" data-thumb="talent:2">Offer</span></span>
+        <span class="tab">Folder 01</span>
+        <span class="folder-title">Talent Acquisition</span>
+        <span class="count">02 works</span>
+      </button>
+      <button class="folder" type="button" data-filter="operations" aria-pressed="false">
+        <span class="thumbs" aria-hidden="true"><span class="thumb" data-thumb="operations:0">KEKA</span><span class="thumb" data-thumb="operations:1">HRIS</span><span class="thumb" data-thumb="operations:2">Payroll</span></span>
+        <span class="tab">Folder 02</span>
+        <span class="folder-title">HR Operations</span>
+        <span class="count">02 works</span>
+      </button>
+      <button class="folder" type="button" data-filter="onboarding" aria-pressed="false">
+        <span class="thumbs" aria-hidden="true"><span class="thumb" data-thumb="onboarding:0">Welcome</span><span class="thumb" data-thumb="onboarding:1">Engage</span><span class="thumb" data-thumb="onboarding:2">Belong</span></span>
+        <span class="tab">Folder 03</span>
+        <span class="folder-title">Onboarding and Engagement</span>
+        <span class="count">02 works</span>
+      </button>
+      <button class="folder" type="button" data-filter="policies" aria-pressed="false">
+        <span class="thumbs" aria-hidden="true"><span class="thumb" data-thumb="policies:0">Policy</span><span class="thumb" data-thumb="policies:1">SOPs</span><span class="thumb" data-thumb="policies:2">Lifecycle</span></span>
+        <span class="tab">Folder 04</span>
+        <span class="folder-title">Policies and Systems</span>
+        <span class="count">02 works</span>
+      </button>
+      <button class="folder" type="button" data-filter="partnering" aria-pressed="false">
+        <span class="thumbs" aria-hidden="true"><span class="thumb" data-thumb="partnering:0">Partner</span><span class="thumb" data-thumb="partnering:1">Lead</span><span class="thumb" data-thumb="partnering:2">Trust</span></span>
+        <span class="tab">Folder 05</span>
+        <span class="folder-title">People Partnering</span>
+        <span class="count">02 works</span>
+      </button>
+    </div>
+    <div class="filter-note">
+      <span class="micro">Project list</span>
+      <span class="counter" id="filterNote">Showing 10 / 10</span>
+    </div>
+    <div class="rows" style="margin-top:3vh">
+      <a class="row" data-cat="talent" href="https://github.com/lizafiroz16-hue/hr-hiring-playbook" target="_blank" rel="noopener">
+        <span class="no">01</span><h3>Talent Acquisition at STEMbotix</h3>
+        <span class="meta"><b>Talent Acquisition</b>STEMbotix · 2026</span>
+      </a>
+      <a class="row" data-cat="talent" href="https://github.com/lizafiroz16-hue/hr-hiring-playbook" target="_blank" rel="noopener">
+        <span class="no">02</span><h3>Candidate Experience</h3>
+        <span class="meta"><b>Talent Acquisition</b>Across hiring</span>
+      </a>
+      <a class="row" data-cat="operations" href="https://github.com/lizafiroz16-hue/keka-hris-operations" target="_blank" rel="noopener">
+        <span class="no">03</span><h3>HR Operations with KEKA HRIS</h3>
+        <span class="meta"><b>HR Operations</b>STEMbotix · 2026</span>
+      </a>
+      <a class="row" data-cat="operations" href="systems.html">
+        <span class="no">04</span><h3>Payroll Coordination</h3>
+        <span class="meta"><b>HR Operations</b>STEMbotix · 2026</span>
+      </a>
+      <a class="row" data-cat="onboarding" href="https://github.com/lizafiroz16-hue/employee-onboarding-system" target="_blank" rel="noopener">
+        <span class="no">05</span><h3>Employee Onboarding System</h3>
+        <span class="meta"><b>Onboarding and Engagement</b>Case study on GitHub</span>
+      </a>
+      <a class="row" data-cat="onboarding" href="https://github.com/lizafiroz16-hue/employee-onboarding-system" target="_blank" rel="noopener">
+        <span class="no">06</span><h3>Onboarding and Employee Engagement</h3>
+        <span class="meta"><b>Onboarding and Engagement</b>STEMbotix · 2026</span>
+      </a>
+      <a class="row" data-cat="policies" href="systems.html">
+        <span class="no">07</span><h3>HR Policies and SOPs</h3>
+        <span class="meta"><b>Policies and Systems</b>STEMbotix · 2026</span>
+      </a>
+      <a class="row" data-cat="policies" href="https://github.com/lizafiroz16-hue/keka-hris-operations" target="_blank" rel="noopener">
+        <span class="no">08</span><h3>Employee Lifecycle Systems</h3>
+        <span class="meta"><b>Policies and Systems</b>People operations</span>
+      </a>
+      <a class="row" data-cat="partnering" href="https://www.linkedin.com/in/liza-lokhandwala-4a968a221/" target="_blank" rel="noopener">
+        <span class="no">09</span><h3>HR Business Partnering</h3>
+        <span class="meta"><b>People Partnering</b>STEMbotix · 2026</span>
+      </a>
+      <a class="row" data-cat="partnering" href="https://www.linkedin.com/in/liza-lokhandwala-4a968a221/" target="_blank" rel="noopener">
+        <span class="no">10</span><h3>Leadership Support</h3>
+        <span class="meta"><b>People Partnering</b>Reports directly to the CEO</span>
+      </a>
+    </div>
+    <p class="micro" style="margin-top:6vh">Case studies open on GitHub · Profile opens on LinkedIn</p>
+  </section>
+
+</main>
+
+<nav class="pill" aria-label="Site">
+  <a href="index.html">Home</a>
+  <a href="work.html" aria-current="page">All Work</a>
+  <a href="film.html">Story</a>
+  <a href="systems.html">Systems</a>
+  <button type="button" data-open-contact>Contact</button>
+</nav>
+
+<div class="sheet-backdrop" id="sheetBackdrop"></div>
+<section class="sheet" id="contactSheet" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Contact Liza Lokhandwala" hidden>
+  <div class="sheet-video" id="contactVideo" aria-hidden="true"><div class="yt-inner"></div></div>
+  <div class="sheet-shade" aria-hidden="true"></div>
+  <div class="grab" aria-hidden="true"></div>
+  <button class="sheet-close" id="sheetClose" type="button">Close</button>
+  <div class="sheet-content">
+    <p class="eyebrow">Contact</p>
+    <h2>Liza<br>Lokhandwala</h2>
+    <p class="lede" style="font-size:20px">Senior HR Executive at STEMbotix<br>Gandhinagar, Gujarat, India</p>
+    <div class="sheet-links">
+      <a class="link-line" href="https://www.linkedin.com/in/liza-lokhandwala-4a968a221/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="link-line" href="https://github.com/lizafiroz16-hue" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<script src="assets/photos.js"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
