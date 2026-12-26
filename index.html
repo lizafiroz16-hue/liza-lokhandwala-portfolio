@@ -12,12 +12,10 @@
 <script src="assets/portrait.js"></script>
 <script>if(window.PORTRAIT)document.documentElement.style.setProperty("--portrait-url",'url("'+window.PORTRAIT+'")');</script>
 </head>
-<body class="nebula-home">
-<div class="nebula" aria-hidden="true"></div>
-<canvas id="particles" aria-hidden="true"></canvas>
-<div class="moon-field" aria-hidden="true"><div class="moon"><div class="moon-tex"></div></div></div>
-<div class="vignette" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
+<body class="page-home">
+<div class="bloom-field" aria-hidden="true"></div>
+<div class="lily-field" aria-hidden="true"></div>
+<div class="hr-field" aria-hidden="true"></div>
 
 <a class="brand" href="index.html">Liza Lokhandwala<small>Senior HR Executive</small></a>
 
@@ -234,10 +232,10 @@
       <div class="clock"><b data-clock>00:00:00</b><span>Gandhinagar</span></div>
       <div class="arc-wrap" aria-hidden="true">
         <svg viewBox="0 0 400 90" fill="none">
-          <path id="arcPath" d="M10 78 Q 200 -30 390 78" stroke="rgba(133,206,209,.45)" stroke-width="1.5" stroke-dasharray="4 6"/>
-          <circle cx="10" cy="78" r="4" fill="#85CED1"/>
-          <circle cx="390" cy="78" r="4" fill="#85CED1"/>
-          <circle r="6" fill="#FFF6E8">
+          <path id="arcPath" d="M10 78 Q 200 -30 390 78" stroke="rgba(124,58,237,.45)" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <circle cx="10" cy="78" r="4" fill="#7C3AED"/>
+          <circle cx="390" cy="78" r="4" fill="#7C3AED"/>
+          <circle r="6" fill="#7C3AED">
             <animateMotion dur="6s" repeatCount="indefinite" path="M10 78 Q 200 -30 390 78"/>
           </circle>
         </svg>
@@ -282,11 +280,11 @@
     <p class="eyebrow reveal">Scene 13 <span class="dot">·</span> Countdown Leader</p>
     <div class="countdown-stage reveal d1" id="countdownStage">
       <svg viewBox="0 0 400 400" fill="none" aria-hidden="true">
-        <circle cx="200" cy="200" r="188" stroke="rgba(133,206,209,.5)" stroke-width="1.5"/>
-        <circle cx="200" cy="200" r="140" stroke="rgba(133,206,209,.28)" stroke-width="1"/>
-        <line x1="200" y1="0" x2="200" y2="400" stroke="rgba(133,206,209,.3)"/>
-        <line x1="0" y1="200" x2="400" y2="200" stroke="rgba(133,206,209,.3)"/>
-        <g class="sweep"><path d="M200 200 L200 12 A188 188 0 0 1 332 68 Z" fill="rgba(133,206,209,.16)"/></g>
+        <circle cx="200" cy="200" r="188" stroke="rgba(124,58,237,.5)" stroke-width="1.5"/>
+        <circle cx="200" cy="200" r="140" stroke="rgba(124,58,237,.28)" stroke-width="1"/>
+        <line x1="200" y1="0" x2="200" y2="400" stroke="rgba(124,58,237,.3)"/>
+        <line x1="0" y1="200" x2="400" y2="200" stroke="rgba(124,58,237,.3)"/>
+        <g class="sweep"><path d="M200 200 L200 12 A188 188 0 0 1 332 68 Z" fill="rgba(124,58,237,.16)"/></g>
       </svg>
       <div class="count-num" aria-live="polite">3</div>
     </div>
@@ -295,8 +293,7 @@
 
   <!-- SCENE 14 FINALE -->
   <section class="scene finale">
-    <div class="yt-cover" id="finaleVideo" aria-hidden="true"><div class="yt-inner"></div></div>
-    <div class="yt-shade" aria-hidden="true"></div>
+    <div class="finale-lilies" aria-hidden="true"></div>
     <p class="eyebrow reveal">Scene 14 <span class="dot">·</span> End Credit</p>
     <h2 class="display finale-name reveal d1">Liza<br>Lokhandwala</h2>
     <p class="lede reveal d2" style="margin-top:3vh">Senior HR Executive at STEMbotix, Gandhinagar.</p>
